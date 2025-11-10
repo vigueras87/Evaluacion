@@ -1,0 +1,12 @@
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\bin\Debug\net9.0\EvaluacionWebAPI.Entidades.deps.json
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\bin\Debug\net9.0\EvaluacionWebAPI.Entidades.dll
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\bin\Debug\net9.0\EvaluacionWebAPI.Entidades.pdb
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.AssemblyInfoInputs.cache
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.AssemblyInfo.cs
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.csproj.CoreCompileInputs.cache
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.sourcelink.json
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.dll
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\refint\EvaluacionWebAPI.Entidades.dll
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\EvaluacionWebAPI.Entidades.pdb
+C:\Users\vigue\OneDrive\Documentos\GitHub\Evaluacion\EvaluacionWebAPI.Entidades\obj\Debug\net9.0\ref\EvaluacionWebAPI.Entidades.dll
